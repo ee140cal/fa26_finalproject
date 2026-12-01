@@ -55,13 +55,11 @@ following template:
       (d) Transient Voltage Output simulation of the Startup, Load step
       changes\
       (e) Quiescent current simulation of the Startup
+      (f) Time-domain plots showing the wake-up (**WU**) signals.
 
-    - **System-Level Results**:
+    - **System-Level Results (Optional)** :
 
-      1.  Time-domain plots showing the wake-up (**WU**) and enable
-          (**EN**) signals.
-
-      2.  Zoomed-in transient plots showing the PRBS sequence input,
+      1.  Zoomed-in transient plots showing the PRBS sequence input,
           channel output, CTLE output, PGA output (if applicable),
           comparator output, and the error flag. If your simulation has
           bit errors, zoom in on the specific time window where an error
@@ -69,7 +67,7 @@ following template:
           any valid data window after the enable signal is asserted.
           This must be done for each channel (A, B, and C).
 
-      3.  A summary table comparing your system-level simulation results
+      2.  A summary table comparing your system-level simulation results
           against each specification.
 
     - **EE240A Only (Corner Analysis)**: Discuss performance at SS /
